@@ -1,0 +1,48 @@
+body {
+  margin: 0;
+  background-color: rgb(141, 150, 152); /* Arka plan gri */
+  font-family: Arial, sans-serif;
+}
+
+.main-app {
+  padding: 20px;
+  background-color: rgb(141, 150, 152); /* Main içerik gri */
+}
+
+.upload-section {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+button {
+  padding: 10px 20px;
+  background-color: rgb(160, 206, 244);
+  border: 2px solid #4a4a4a; /* Koyu gri çerçeve */
+  color: black;
+  cursor: pointer;
+  margin-bottom: 20px;
+  border-radius: 5px; /* istersen köşeleri hafif yuvarlat */
+  margin-right: 10px; /* İki buton arasına boşluk */
+}
+
+button:hover {
+  background-color: rgb(140, 190, 230); /* Hover için biraz koyulaştır */
+}
+
+
+.result-section table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.result-section th,
+.result-section td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: left;
+}
+
+.result-section th {
+  background-color: #ccc;
+}
